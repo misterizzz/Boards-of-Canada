@@ -1,7 +1,7 @@
 {
   "Bandcamp": {
     "content_snapshot": "Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn\u2019t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
-    "last_checked": 1795889889,
+    "last_checked": 1795909634,
     "releases": {
       "https://boardsofcanada.bandcamp.com/#content-hash=0a8a7e7903e183cc": "Page content changed (hash 0a8a7e7903e183cc)"
     }
@@ -49,34 +49,34 @@
   },
   "BoC Hero Image": {
     "byte_length": 2023,
-    "last_checked": 1795889888,
+    "last_checked": 1795909634,
     "releases": {
-      "https://boardsofcanada.com/assets/bg.jpg#raw-hash=3f0c5faf06c7c399": "Raw content changed (hash 3f0c5faf06c7c399)"
+      "https://boardsofcanada.com/assets/bg.jpg#raw-hash=5f43de8ac78f9503": "Raw content changed (hash 5f43de8ac78f9503)"
     }
   },
   "BoC Klaviyo": {
     "byte_length": 13158,
-    "last_checked": 1795889888,
+    "last_checked": 1795909633,
     "releases": {
-      "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg#raw-hash=9eff5492b4f790a6": "Raw content changed (hash 9eff5492b4f790a6)"
+      "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg#raw-hash=814b7fc7d331f952": "Raw content changed (hash 814b7fc7d331f952)"
     }
   },
   "BoC Official": {
     "content_snapshot": "JavaScript is disabled In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
-    "last_checked": 1795889888,
+    "last_checked": 1795909633,
     "releases": {
       "https://boardsofcanada.com/#content-hash=4dcca380f1355688": "Page content changed (hash 4dcca380f1355688)"
     }
   },
   "BoC Sharing Image": {
     "byte_length": 2023,
-    "last_checked": 1795889889,
+    "last_checked": 1795909634,
     "releases": {
-      "https://boardsofcanada.com/assets/sharing.jpg#raw-hash=75de172d1aa73168": "Raw content changed (hash 75de172d1aa73168)"
+      "https://boardsofcanada.com/assets/sharing.jpg#raw-hash=539e2c647966e304": "Raw content changed (hash 539e2c647966e304)"
     }
   },
   "Warp": {
-    "last_checked": 1795889887,
+    "last_checked": 1795909632,
     "releases": {
       "https://warp.net/products/502760-boards-of-canada-t-shirt-green": "Boards Of Canada T-Shirt - Green",
       "https://warp.net/products/505112-nuclear-family-logo-t-shirt-spectra-yellow": "Nuclear Family Logo T-Shirt - Spectra Yellow",
@@ -128,7 +128,7 @@
     "releases": {}
   },
   "_telemetry": {
-    "last_run": 1795889889,
+    "last_run": 1795909634,
     "sources": {
       "Bandcamp": {
         "fetch": "ok",
@@ -146,7 +146,7 @@
         "fetch": "ok",
         "final_url": "https://bleep.com/artist/78-boards-of-canada",
         "html_length": 2023,
-        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AFravtROaGjv7/m3vRaAkQJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMJzCBJa5uuyLkX98OAgEQgDvSix9G4Uc9CG3Xu+4yBb5kXot87cgd4U5HtPBKSRJFfcMo1cBWbQEm7RuCPrTta3SXWfIJEVqu8yjE/A==\", \"iv\":\"CgAHwx7x5QAAAyD1\", \"context\":\"/JAmQKqBiXPiHm4lcExZCRw/sVhcUrJW7mtYfeo159BVO2rsSVb8f5YmgaKR+QxGRJ1qzxQ31Ze49VOyhD2ljLDcGuoGwp0AhR0zhDzP+VfXE19G8t4UurUzgTxhXFLjph49fYsLmW49wWOIA80xjqWXSvTYkeiFxSbPjXyxVKPutxhO4+5Qw25qH5Kl+IhapYapZQ+iK4H9Xekbwrr9SmHkwVmAbMZ+ObK3IV0sMoKh2GZ0VJjVqqOiMCaiHP/MLbtEfBSm8/nMoeGe/BdA6JugyaEF8g6jswujCbpZxfOxZPWAmbMMKQ9OLuOwkv6xm4yW6Sa+t+HnAiH5o5uvJPml4wRsrrlS5aNeN3RxU4VD0XiT/J7Wspi0NV7q/HGyPshyNNp5zf9MUy11QhoMtr0=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
+        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AFravtROaGjv7/m3vRaAkQJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMJzCBJa5uuyLkX98OAgEQgDvSix9G4Uc9CG3Xu+4yBb5kXot87cgd4U5HtPBKSRJFfcMo1cBWbQEm7RuCPrTta3SXWfIJEVqu8yjE/A==\", \"iv\":\"CgAGOR7zfAAAEnVY\", \"context\":\"TvsVl8FQ9HRLVspz+uJTvMFxQ6BropooC/rHSF6jWtqQIPJS+Zc5KYB9czaqKBzd309HtuY/TnR1fz4OtBBrpAsJ30aqBoDLr/fe0Pur1HkkjgyoFojbFJVA6S7fyInDP/sfztvmul48K5VFpX30a2Zj+00NdeUmnUt852MGba3hR78Gfb04qzlH6P6Vklwk6aERVozXRMvLo91EMkwANDsiF69h9TSK2IRz4ywQQOL6qtZlW3rctYgdKXGgI75ezoyyr+pXKqC/TfSKdEP4iDZKpXddih44eAK/IEdCxLR17ERJAX9rE97IBcF5WtgmQfosA7+rm3U+WLP0qSFa3hfMmKDj6MLLhcHcoEOOFwGEtsZEQ8J1ecS7nZyBKkbM9bsKHNY+vzVjw34HeTTV3H0=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
         "http_status": 202,
         "looks_like_cloudflare_challenge": false,
         "matched_count": 0,
@@ -162,7 +162,7 @@
         "final_url": "https://bleep.com/boards-of-canada-hi-scores",
         "http_status": 202,
         "matched_count": 1,
-        "raw_hash_prefix": "3f0c5faf06c7c399"
+        "raw_hash_prefix": "5f43de8ac78f9503"
       },
       "BoC Klaviyo": {
         "byte_length": 13158,
@@ -170,13 +170,13 @@
         "final_url": "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg",
         "http_status": 200,
         "matched_count": 1,
-        "raw_hash_prefix": "9eff5492b4f790a6"
+        "raw_hash_prefix": "814b7fc7d331f952"
       },
       "BoC Official": {
         "fetch": "ok",
         "final_url": "https://bleep.com/boards-of-canada-hi-scores",
         "html_length": 2023,
-        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AFravtROaGjv7/m3vRaAkQJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMJzCBJa5uuyLkX98OAgEQgDvSix9G4Uc9CG3Xu+4yBb5kXot87cgd4U5HtPBKSRJFfcMo1cBWbQEm7RuCPrTta3SXWfIJEVqu8yjE/A==\", \"iv\":\"CgAHyx7yxgAAB9wo\", \"context\":\"jDjyQ5kSGkt/oy+ANcGRUjsEjASnwVtHuHM6MTYoaVuK1qYYW+NyQiPmOrdGFGredQMtZldZQT6lTemr/V+diRtgdAm3ldWsFvzz4cXyXRL9qw/stAvG74n0dioGmB0RrufiaQcWqDxL0JGqtGdPHrL8zNRKlevAnk+rsaF8+Rp08UJovS6pPOnQv4l825hDbNwkHiB2XFYzwRhJsjJwaq0TOJU4R1ytZaqh9w1lLapzP5NUExkgvfTWz4DmmLOz0+eYZLSDBXWLvceWOcpQ5pykfIwS+1zlvKei0xMVgSXTkZvbXW1q0EEpSml8G7g0TgjmqDN3Gzp9owjU3h5pMIAimGspxeqPvpyz/1mAIwPVyKKyyIrbx99BRQ0/cAnLGo20c+hLt52gwd7kVSgMlZw=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
+        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AFravtROaGjv7/m3vRaAkQJAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMJzCBJa5uuyLkX98OAgEQgDvSix9G4Uc9CG3Xu+4yBb5kXot87cgd4U5HtPBKSRJFfcMo1cBWbQEm7RuCPrTta3SXWfIJEVqu8yjE/A==\", \"iv\":\"CgAEzx7x/AAAEeJG\", \"context\":\"ELh5lUfxMhoANUnNFxOhDSN0eQo+4RF0ACGaZG+amv9sBwX9J5QPClfTM04gf0vylr9VqcjTZcHRYaF347MaiifuwPa88PdXDvmWqyL6egza45cf+rIi1UT9kCLdop0fj/dkfiAIvPdeEaY6PprvQorXwr6IkD66rfW+T7UNvn6zQ60tkbMltPQj5+SvEqjJ8SotbG9Rg13XV0HqO0kxxNiT4U/uYN/ccp+mEX+Fw0igtou/cI8vaw4RcPLR+E6zfsffbSS65XSeLhvphCmfZWgbRPZzt5rSxzq9KQEyu9A+tE2leOWEuSxRwcY9hGx8DTtN5a3bbmifoI5kFImVp0qMFy4e4OSJxjK04ey5KghNnvIzoLzJc+AtEd8nh0eNyYpxSNs01nGv0ZW406/MxVE=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
         "http_status": 202,
         "looks_like_cloudflare_challenge": false,
         "matched_count": 1,
@@ -192,7 +192,7 @@
         "final_url": "https://bleep.com/boards-of-canada-hi-scores",
         "http_status": 202,
         "matched_count": 1,
-        "raw_hash_prefix": "75de172d1aa73168"
+        "raw_hash_prefix": "539e2c647966e304"
       },
       "Warp": {
         "fetch": "ok",
