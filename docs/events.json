@@ -1,5 +1,12 @@
 [
   {
+    "ts": 1796597530,
+    "source": "boardsofcanada.com",
+    "category": "update",
+    "title": "email popup/newsletter config changed",
+    "url": "https://boardsofcanada.com/"
+  },
+  {
     "ts": 1796541170,
     "source": "boardsofcanada.com",
     "category": "update",
@@ -3490,13 +3497,6 @@
     "source": "boardsofcanada.com",
     "category": "update",
     "title": "email popup/newsletter config changed",
-    "url": "https://boardsofcanada.com/"
-  },
-  {
-    "ts": 1792478670,
-    "source": "boardsofcanada.com",
-    "category": "update",
-    "title": "social-share preview image changed",
     "url": "https://boardsofcanada.com/"
   }
 ]
