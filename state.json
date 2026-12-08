@@ -1,7 +1,7 @@
 {
   "Bandcamp": {
     "content_snapshot": "Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn\u2019t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
-    "last_checked": 1796655277,
+    "last_checked": 1796702388,
     "releases": {
       "https://boardsofcanada.bandcamp.com/#content-hash=0a8a7e7903e183cc": "Page content changed (hash 0a8a7e7903e183cc)"
     }
@@ -49,34 +49,34 @@
   },
   "BoC Hero Image": {
     "byte_length": 7843,
-    "last_checked": 1796655277,
+    "last_checked": 1796702388,
     "releases": {
       "https://boardsofcanada.com/assets/bg.jpg#raw-hash=39da321d38162fbe": "Raw content changed (hash 39da321d38162fbe)"
     }
   },
   "BoC Klaviyo": {
     "byte_length": 13158,
-    "last_checked": 1796655276,
+    "last_checked": 1796702388,
     "releases": {
-      "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg#raw-hash=e1fbe8ba7e97e935": "Raw content changed (hash e1fbe8ba7e97e935)"
+      "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg#raw-hash=fa6d7939f3af8cbd": "Raw content changed (hash fa6d7939f3af8cbd)"
     }
   },
   "BoC Official": {
     "content_snapshot": "BOARDS OF CANADA BOARDS OF CANADA In A Beautiful Place Out In The Country Hi Scores Trans Canada Highway Twoism The Campfire Headphase Inferno Music Has The Right To Children Tomorrow's Harvest Geogaddi transmissions merchandise",
-    "last_checked": 1796655276,
+    "last_checked": 1796702388,
     "releases": {
       "https://boardsofcanada.com/#content-hash=7bc6b0fb8e30e1e5": "Page content changed (hash 7bc6b0fb8e30e1e5)"
     }
   },
   "BoC Sharing Image": {
     "byte_length": 7843,
-    "last_checked": 1796655277,
+    "last_checked": 1796702388,
     "releases": {
       "https://boardsofcanada.com/assets/sharing.jpg#raw-hash=39da321d38162fbe": "Raw content changed (hash 39da321d38162fbe)"
     }
   },
   "Warp": {
-    "last_checked": 1796655275,
+    "last_checked": 1796702387,
     "releases": {
       "https://warp.net/products/502760-boards-of-canada-t-shirt-green": "Boards Of Canada T-Shirt - Green",
       "https://warp.net/products/505112-nuclear-family-logo-t-shirt-spectra-yellow": "Nuclear Family Logo T-Shirt - Spectra Yellow",
@@ -128,7 +128,7 @@
     "releases": {}
   },
   "_telemetry": {
-    "last_run": 1796655277,
+    "last_run": 1796702388,
     "sources": {
       "Bandcamp": {
         "fetch": "ok",
@@ -146,7 +146,7 @@
         "fetch": "ok",
         "final_url": "https://bleep.com/artist/78-boards-of-canada",
         "html_length": 2023,
-        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AH3aO0pYtuHyHVMnZvjWbo5AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMciiC0qyTzNkPGd5dAgEQgDtf8EWV+RQxI2WpB54E0DvjhCgUf0mdW5QACuEgqD2EVqDDfTAd8LIPYlR79Q3q5r2IuI2nUtfuzzkwFA==\", \"iv\":\"CgAFoB+p5wAAAIHK\", \"context\":\"+WsdnnLF29KkkjbQo+PR6x92MUZ/w8CIrIjEqGm2cY0CNN9lekynMmv53U+3YS4T2chgviHM5S0nPQgcjrE0+jEKCQAQbVvgM1kx6SUeEGdUCyDN+R65KqCwyFAAQnqJDr+B5Y0oYM0pgjOAE2Vh9Ipt9jc8ySTPfkAwZiiHyX27iJDmf0aoQfz0JQtTqJqu2jHF16BUtonZKXdHyDfmZAelCOyeJR+RSfSPShbKVBoNZwR6vB2XcAlex9tubTn9OWPl/LZwNlgBIlrUqrtvrXKk+qPgkhKj4MNSTYVch3rrUCaVnm+Ly2qto2ZVW6jLvctkP2d57V9fW7VtWsSZRstX7kVDTiikV0uE0dbd8IpYcSvoF+qrOaIAYRh+HqS5zYBudetLFXsl+1qHHwmZAHY=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
+        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AF5+YdAQJHAMHNpFcarkYJBAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMCypux75oVZeqnl4pAgEQgDuliXnWiHNeMQzRTRR97FJMb/blkL9XHr9qZQSAVXdjIMrhfD7sRW+yWROlgbls8BIB7ZeTUaWIP3TQUg==\", \"iv\":\"CgAHER7SwwAAAI/i\", \"context\":\"86ki8biz/AIr52JZZ/sA0+dqZek54O9wszAKvv+dmLzDhB71bYI17RDcs16i6R8EFpmX2qe5+MYQopCqRw4fJCG01VUqArOWhqYGp341eA3x1cWuKz/bDyOo8ECRAmnmLZLg7SZOFri+LzQoXuVyTVjEHA6gFdkJ4HIzFnJQLBOg8jkcyY3BxCaFbNHDlG7kEDCxtUcvvUY8TnnJvyr8yK5uUcBFF+870I+TSClU/iSPyWqWhuRR3eX2c/vfzd9AYrypdy8oTt0tpylqNZc+S1hQQYr2BIpfce6mDdm7RzoPeDWx+4MwUlbe+aPp39/meqltaS5i69UCcw8gxtgW4xidDIoI7yAptYYeHvWrRf3JN9OkajEelzSn/AuNcsKt0YMFp7h8Sj0xN3swHh0WLIY=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
         "http_status": 202,
         "looks_like_cloudflare_challenge": false,
         "matched_count": 0,
@@ -170,7 +170,7 @@
         "final_url": "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg",
         "http_status": 200,
         "matched_count": 1,
-        "raw_hash_prefix": "e1fbe8ba7e97e935"
+        "raw_hash_prefix": "fa6d7939f3af8cbd"
       },
       "BoC Official": {
         "fetch": "ok",
