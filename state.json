@@ -1,7 +1,7 @@
 {
   "Bandcamp": {
     "content_snapshot": "Client Challenge JavaScript is disabled in your browser. Please enable JavaScript to proceed. A required part of this site couldn\u2019t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser.",
-    "last_checked": 1797706053,
+    "last_checked": 1797716726,
     "releases": {
       "https://boardsofcanada.bandcamp.com/#content-hash=0a8a7e7903e183cc": "Page content changed (hash 0a8a7e7903e183cc)"
     }
@@ -49,34 +49,34 @@
   },
   "BoC Hero Image": {
     "byte_length": 7843,
-    "last_checked": 1797706053,
+    "last_checked": 1797716726,
     "releases": {
       "https://boardsofcanada.com/assets/bg.jpg#raw-hash=39da321d38162fbe": "Raw content changed (hash 39da321d38162fbe)"
     }
   },
   "BoC Klaviyo": {
     "byte_length": 13337,
-    "last_checked": 1797706053,
+    "last_checked": 1797716725,
     "releases": {
       "https://static.klaviyo.com/onsite/js/Rwheqg/klaviyo.js?company_id=Rwheqg#raw-hash=80d5d4ad8957328f": "Raw content changed (hash 80d5d4ad8957328f)"
     }
   },
   "BoC Official": {
     "content_snapshot": "BOARDS OF CANADA BOARDS OF CANADA In A Beautiful Place Out In The Country Hi Scores Trans Canada Highway Twoism The Campfire Headphase Inferno Music Has The Right To Children Tomorrow's Harvest Geogaddi transmissions merchandise",
-    "last_checked": 1797706053,
+    "last_checked": 1797716725,
     "releases": {
       "https://boardsofcanada.com/#content-hash=7bc6b0fb8e30e1e5": "Page content changed (hash 7bc6b0fb8e30e1e5)"
     }
   },
   "BoC Sharing Image": {
     "byte_length": 7843,
-    "last_checked": 1797706053,
+    "last_checked": 1797716726,
     "releases": {
       "https://boardsofcanada.com/assets/sharing.jpg#raw-hash=39da321d38162fbe": "Raw content changed (hash 39da321d38162fbe)"
     }
   },
   "Warp": {
-    "last_checked": 1797706052,
+    "last_checked": 1797716724,
     "releases": {
       "https://warp.net/products/502760-boards-of-canada-t-shirt-green": "Boards Of Canada T-Shirt - Green",
       "https://warp.net/products/505112-nuclear-family-logo-t-shirt-spectra-yellow": "Nuclear Family Logo T-Shirt - Spectra Yellow",
@@ -128,7 +128,7 @@
     "releases": {}
   },
   "_telemetry": {
-    "last_run": 1797706053,
+    "last_run": 1797716726,
     "sources": {
       "Bandcamp": {
         "fetch": "ok",
@@ -146,7 +146,7 @@
         "fetch": "ok",
         "final_url": "https://bleep.com/artist/78-boards-of-canada",
         "html_length": 2023,
-        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AGJbE+5hjckRRyhPLppruhGAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMxG+WkcnczFMDAKHbAgEQgDtFROzRd1wL/7tuQVmjYD7e/uA2Y9/InWmE+mDOxjifybNIyTt2/JTUOY4slYIwKfNX7R3mxUVQ+M+rzg==\", \"iv\":\"CgAF4B7OxgAAAArd\", \"context\":\"QDMm/5dEfTC3r9s47i3MehyfsrTCcuPk91gmzrwC035Z7I7Bz5pQ0wto8P42Uu/2DsLeWqzLMZWsaLYabVINJD4jb3u0scEuVwoGcDR+PRsjl+QRKK5l1xZuuDYs7D5v7jG83pTtGNxwL4YNDZjnZQ2KzAWYL+H7XEBEw/TG+tputhwD30hCbls2IUb1ZrOKd0yIAx/r3gducp9Y4DODWHaQmdJgTE0pSf2fmY431TqTpOUzStI4Fj1qepMEAjrVIO1l3rdYLPxE+cTfrS6Yv3v7fQecV9VQU+wsb6abIK96/u3BvnjAd16s28B85stmt+Wkm18VfE119oQZt079r2//8Hm9WkqL4IeS2opxUL9TpqT1QMn32cRRDD7EsjcfGqzdneGI5lu2FVtQn2vVtUs=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
+        "html_sample": "<!DOCTYPE html> <html lang=\"en\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <title></title> <style> body { font-family: \"Arial\"; } </style> <script type=\"text/javascript\"> window.awsWafCookieDomainList = []; window.gokuProps = { \"key\":\"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AGJbE+5hjckRRyhPLppruhGAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMxG+WkcnczFMDAKHbAgEQgDtFROzRd1wL/7tuQVmjYD7e/uA2Y9/InWmE+mDOxjifybNIyTt2/JTUOY4slYIwKfNX7R3mxUVQ+M+rzg==\", \"iv\":\"CgAHOR7L2gAAAAis\", \"context\":\"6v9Xz53RuC25cF1e5XLjdYAhkv6bXklaNt3LFxi0Vw6t4eInxJXKgl7lQMETFTRZrkcqLvEh8aPbaj+omHgdZYxK4rJaT63nKhz7+sDINJJbkHxH+0IlXk/1djG0ZthwOKFJvUeyjw/3gHDryTimtIk6p1o9cnihu671AFCcLo7pNvPRIsVTdC1g6TNSYGQXo+6DZ44OtgU2J3wwTWmKwazOBylARlVQC1/J6rLwjI3vMiuSTZfSJRLkyFLFe6ScDpSVF8rPCg3saugtEK+bmEhZ3raMwasD1jJixczI3I+Q6Pf38MA/fd926MPCl8qD62lw2t/nV/FaLLX5pydkAythoRe2qpXdsr50BFH4ZzW/Bmg1/0nPlLrGL11lm9fJYGVdBLhngZE64yk9iqNf5NU=\" }; </script> <script src=\"https://be94dcbc5ac4.2e11b9a5.eu-west-1.token.awswaf.com/be94dcbc5ac4/72771a2d495e/4240c51e66bc/challenge.js\"></script> </head> <body> <div id=\"challenge-container\"></div> <script type=\"text/javascript\"> AwsWafIntegration.saveReferrer(); AwsWafIntegration.checkForceRefresh().then((forceRefresh) => { if (forceRefresh) { AwsWafIntegration.forceRefreshToken().then(() => { window.location.reload(true); }); } else { AwsWafIntegration.getToken().then(() => { window.location.reload(true); }); } }); </script> <noscript> <h1>JavaScript is disabled</h1> In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page. </noscript> </body> </html>",
         "http_status": 202,
         "looks_like_cloudflare_challenge": false,
         "matched_count": 0,
